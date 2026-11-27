@@ -129,3 +129,12 @@ Neue Artikel erscheinen regelmäßig.
 ---
 
 > **GPUs mieten statt kaufen:** [Jetzt RunPod ausprobieren →](https://runpod.io?ref=jo7pk601) — günstige GPUs auf Abruf für deine KI-Projekte.
+
+---
+
+## Weiterlesen auf KI-Lampe
+
+- [Flux.1 Dev mit ComfyUI installieren – Schritt-für-Schritt Anleitung (2026)](/article/comfyui-flux-lokal-einrichten)
+- [Flux Kontext: Kleidung ändern in ComfyUI – Outfit per Prompt tauschen (2026)](/article/flux-kontext-kleidung-aendern-comfyui)
+- [Foto-Hintergrund ändern mit Flux Kontext – kostenlos & lokal in ComfyUI (2026)](/article/foto-hintergrund-aendern-flux-kontext)
+- [Stable Diffusion auf CPU nutzen: Komplette Anleitung ohne GPU](/article/stable-diffusion-auf-cpu-nutzen-komplette-anleitung-ohne-gpu)

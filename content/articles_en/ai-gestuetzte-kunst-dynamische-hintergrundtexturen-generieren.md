@@ -147,3 +147,11 @@ Shader "Custom/DynamicTexture" {
 
 ## Conclusion  
 With today’s AI models, you can create dynamic background textures in just minutes that take your design to the next level. By focusing on prompt engineering, understanding each tool’s capabilities, and adding a bit of post‑processing, you’ll get flexible, reusable assets. Experiment with different styles and motions to create unique visual experiences—and let AI become your creative partner.
+
+---
+
+## Keep reading on KI-Lampe
+
+- [Flux.1 Dev mit ComfyUI installieren – Schritt-für-Schritt Anleitung (2026)](/article/comfyui-flux-lokal-einrichten)
+- [Change a Photo Background with Flux Kontext – Free & Local in ComfyUI (2026)](/article/foto-hintergrund-aendern-flux-kontext)
+- [Flux Kontext: Change Clothes in ComfyUI – Swap Any Outfit by Prompt (2026)](/article/flux-kontext-kleidung-aendern-comfyui)

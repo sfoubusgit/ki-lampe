@@ -249,3 +249,12 @@ Beim ersten Durchlauf kann die Berechnung etwas länger dauern, da die Modelle z
 
 Mit der ComfyUI Desktop App lässt sich **Flux.1 Dev** stabil, sauber und reproduzierbar einrichten.  
 Nach der einmaligen Einrichtung steht einer effizienten Arbeit mit hochwertigen Bildgenerierungen nichts mehr im Weg.
+
+---
+
+## Weiterlesen auf KI-Lampe
+
+- [ComfyUI Workflow einrichten: Flux-Bilder automatisch mit Real-ESRGAN 4× hochskalieren](/article/comfyui-workflow-einrichten-flux-bilder-automatisch-mit-real-esrgan-4x-hochskalieren)
+- [Flux Kontext: Kleidung ändern in ComfyUI – Outfit per Prompt tauschen (2026)](/article/flux-kontext-kleidung-aendern-comfyui)
+- [Foto-Hintergrund ändern mit Flux Kontext – kostenlos & lokal in ComfyUI (2026)](/article/foto-hintergrund-aendern-flux-kontext)
+- [RunPod erklärt: Günstige GPUs für KI-Projekte einfach nutzen](/article/runpod-artikel)

@@ -29,9 +29,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ki-lampe.com"),
-  title: "KI-LAMPE",
-  description: "A minimal, calm blog for ideas and thoughts",
+  metadataBase: new URL("https://www.ki-lampe.com"),
+  title: "KI-LAMPE – KI-Bilder, ComfyUI & lokale KI-Tools verständlich erklärt",
+  description: "Praxis-Anleitungen zu KI-Bildern, ComfyUI, Flux und lokalen KI-Tools – getestet auf echter Mittelklasse-Hardware, auf Deutsch und Englisch.",
 };
 
 export default function RootLayout({
@@ -40,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className="m-0 p-0">
+    <html lang="de" suppressHydrationWarning className="m-0 p-0">
       <body className={`${inter.variable} ${jetbrainsMono.variable} ${fraunces.variable} font-sans m-0 p-0`}>
         {/* Google Analytics (GA4) */}
         <Script

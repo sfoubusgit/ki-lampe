@@ -174,3 +174,11 @@ Du weißt jetzt:
 
 Jetzt kannst du eigene KI-Bilder generieren.  
 Wenn du weitere Tutorials wie ControlNet, ComfyUI oder SDXL möchtest – sag einfach Bescheid!
+
+---
+
+## Weiterlesen auf KI-Lampe
+
+- [Stable Diffusion auf CPU nutzen: Komplette Anleitung ohne GPU](/article/stable-diffusion-auf-cpu-nutzen-komplette-anleitung-ohne-gpu)
+- [Flux.1 Dev mit ComfyUI installieren – Schritt-für-Schritt Anleitung (2026)](/article/comfyui-flux-lokal-einrichten)
+- [RunPod erklärt: Günstige GPUs für KI-Projekte einfach nutzen](/article/runpod-artikel)

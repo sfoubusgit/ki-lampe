@@ -220,3 +220,11 @@ Dieser ComfyUI-Workflow mit Flux und Real-ESRGAN ist eine stabile Standardlösun
 Einmal korrekt eingerichtet, erzeugt ComfyUI automatisch größere und schärfere Bilder – reproduzierbar und zuverlässig.
 
 Wenn du jeden Schritt genau befolgt hast, funktioniert der Workflow auch ohne technisches Vorwissen.
+
+---
+
+## Weiterlesen auf KI-Lampe
+
+- [Flux.1 Dev mit ComfyUI installieren – Schritt-für-Schritt Anleitung (2026)](/article/comfyui-flux-lokal-einrichten)
+- [Flux Kontext: Kleidung ändern in ComfyUI – Outfit per Prompt tauschen (2026)](/article/flux-kontext-kleidung-aendern-comfyui)
+- [RunPod erklärt: Günstige GPUs für KI-Projekte einfach nutzen](/article/runpod-artikel)

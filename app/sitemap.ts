@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllArticleSlugs, CATEGORIES } from "@/lib/content";
 
-const BASE = "https://ki-lampe.com";
+const BASE = "https://www.ki-lampe.com";
 
 // Sitemap for the v2 design — lists every current URL so Google re-indexes the new
 // /article/<slug>, /category/<slug> and static pages (the old sitemap pointed at dead /artikel paths).

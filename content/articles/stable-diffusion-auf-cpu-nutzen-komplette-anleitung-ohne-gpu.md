@@ -552,3 +552,11 @@ Wenn du später mehr Performance brauchst, kannst du immer noch auf Cloud-Lösun
 
 - ["Home-Office Produktivität mit KI: So steigerst du deine Effizienz"](/artikel/home-office-produktivitaet-mit-ki-so-steigerst-du-deine-effizienz)
 - ["KI für Content-Erstellung: Professionelle Texte mit ChatGPT erstellen"](/artikel/ki-content-erstellung-professionelle-texte-mit-chatgpt-erstellen)
+
+---
+
+## Weiterlesen auf KI-Lampe
+
+- [Flux.1 Dev mit ComfyUI installieren – Schritt-für-Schritt Anleitung (2026)](/article/comfyui-flux-lokal-einrichten)
+- [RunPod erklärt: Günstige GPUs für KI-Projekte einfach nutzen](/article/runpod-artikel)
+- [Tutorial: Automatic1111 Stable Diffusion installieren (Schritt-für-Schritt Anleitung)](/article/a1111_tutorial_article)

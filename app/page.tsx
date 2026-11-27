@@ -3,6 +3,9 @@ import { CompleteFooter } from "@/components/CompleteFooter";
 import { HomeBand } from "@/components/HomeBand";
 import { ArticleBrowser } from "@/components/ArticleBrowser";
 import { THEMEN, themaCounts, allArticlesLiteBoth } from "@/lib/themen";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const counts = themaCounts();

@@ -6,7 +6,7 @@ import { ArticleViewer } from "@/components/ArticleViewer";
 import { CloudGpuBar } from "@/components/CloudGpuBar";
 import { notFound } from "next/navigation";
 
-const SITE = "https://ki-lampe.com";
+const SITE = "https://www.ki-lampe.com";
 
 /**
  * Article Page
