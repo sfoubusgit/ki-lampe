@@ -13,16 +13,28 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("en");
+  // German-first: the server renders German (what Google indexes; <html lang="de">).
+  // English only via an explicit choice: ?lang=en in the URL or the saved toggle.
+  // No browser-language auto-switch: Googlebot reports an English browser and
+  // would otherwise index the English text on the German pages.
+  const [language, setLanguageState] = useState<Language>("de");
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    // Check for saved language preference or default to English
-    const savedLanguage = localStorage.getItem("language") as Language | null;
-    const browserLanguage = navigator.language.toLowerCase().startsWith("de") ? "de" : "en";
-    
-    const initialLanguage = savedLanguage || browserLanguage;
+    let initialLanguage: Language = "de";
+    try {
+      const param = new URLSearchParams(window.location.search).get("lang");
+      const saved = localStorage.getItem("language");
+      if (param === "en" || param === "de") {
+        initialLanguage = param;
+        localStorage.setItem("language", param);
+      } else if (saved === "en" || saved === "de") {
+        initialLanguage = saved;
+      }
+    } catch {
+      // storage blocked: stay German
+    }
     setLanguageState(initialLanguage);
   }, []);
 
@@ -40,7 +52,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   // Always provide context value, even before mounting
   const contextValue: LanguageContextType = {
-    language: mounted ? language : "en",
+    language: mounted ? language : "de",
     toggleLanguage,
     setLanguage,
   };
