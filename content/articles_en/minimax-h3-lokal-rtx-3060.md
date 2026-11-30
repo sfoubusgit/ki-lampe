@@ -222,5 +222,6 @@ Only need a voice without video, say for narration? A much smaller model does th
 **MiniMax H3 runs on an RTX 3060, and it's usefully fast.** 4 minutes for a 5-second clip with sound is a strong result on a mid-range card. The asterisk: the real minimum is 32 GB of RAM, a current driver and patience for the 42 GB download. If you work at 768p a lot or have less RAM, the cloud is the better deal.
 
 **Your next steps:**
-- [Set up ComfyUI on RunPod](/article/runpod-artikel): the cloud route with real costs
+- [MiniMax H3 on RunPod](/article/minimax-h3-runpod): the same clips in the cloud, 768p in 2.7 instead of 16 minutes
+- [Set up ComfyUI on RunPod](/article/runpod-artikel): cloud basics with real costs
 - Part 2 of the series: image-to-video with MiniMax H3 (coming soon)
