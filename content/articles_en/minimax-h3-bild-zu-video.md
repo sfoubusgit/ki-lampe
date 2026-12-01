@@ -5,7 +5,7 @@ topic: "KI-TOOLS"
 level: "INTERMEDIATE"
 readTime: "10 MIN"
 image: "/images/minimax-h3-bild-zu-video/hero.webp"
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 ![MiniMax H3 image-to-video: animate your own AI images, with sound](/images/minimax-h3-bild-zu-video/hero.webp)
