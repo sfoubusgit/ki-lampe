@@ -175,4 +175,4 @@ Speichere deine Videos vorher: Rechtsklick auf das Video → **Video speichern u
 **Deine nächsten Schritte:**
 - [MiniMax H3 lokal auf der RTX 3060](/article/minimax-h3-lokal-rtx-3060): die kostenlose Variante für zu Hause
 - [ComfyUI auf RunPod einrichten](/article/runpod-artikel): Network Volume, wenn du öfter arbeitest
-- Teil 2 der Serie: Bild-zu-Video mit MiniMax H3 (folgt)
+- Teil 2 der Serie: [Bild-zu-Video mit MiniMax H3](/article/minimax-h3-bild-zu-video): eigene Bilder animieren

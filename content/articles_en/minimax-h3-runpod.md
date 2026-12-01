@@ -175,4 +175,4 @@ Save your videos first: right-click the video → **Save video as**.
 **Your next steps:**
 - [MiniMax H3 locally on an RTX 3060](/article/minimax-h3-lokal-rtx-3060): the free option at home
 - [Set up ComfyUI on RunPod](/article/runpod-artikel): network volume, if you'll use it often
-- Part 2 of the series: image-to-video with MiniMax H3 (coming soon)
+- Part 2 of the series: [image-to-video with MiniMax H3](/article/minimax-h3-bild-zu-video): animate your own images

@@ -224,4 +224,4 @@ Only need a voice without video, say for narration? A much smaller model does th
 **Your next steps:**
 - [MiniMax H3 on RunPod](/article/minimax-h3-runpod): the same clips in the cloud, 768p in 2.7 instead of 16 minutes
 - [Set up ComfyUI on RunPod](/article/runpod-artikel): cloud basics with real costs
-- Part 2 of the series: image-to-video with MiniMax H3 (coming soon)
+- Part 2 of the series: [image-to-video with MiniMax H3](/article/minimax-h3-bild-zu-video): animate your own images

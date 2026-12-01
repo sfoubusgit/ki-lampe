@@ -224,4 +224,4 @@ Du brauchst nur eine Stimme ohne Video, etwa für einen Sprecher? Dafür reicht 
 **Deine nächsten Schritte:**
 - [MiniMax H3 auf RunPod](/article/minimax-h3-runpod): dieselben Clips in der Cloud, 768p in 2,7 statt 16 Minuten
 - [ComfyUI auf RunPod einrichten](/article/runpod-artikel): die Cloud-Grundlagen mit echten Kosten
-- Teil 2 der Serie: Bild-zu-Video mit MiniMax H3 (folgt)
+- Teil 2 der Serie: [Bild-zu-Video mit MiniMax H3](/article/minimax-h3-bild-zu-video): eigene Bilder animieren
