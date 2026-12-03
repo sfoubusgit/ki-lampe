@@ -8,6 +8,7 @@ export const metadata = {
   title: "Themen — KI-Lampe",
   description:
     "Alle Themen von KI-Lampe — Bildgenerierung, KI-Musik, Cloud-GPUs, Games, KI-Kunst und mehr. Finde die Nische, die dich interessiert.",
+  alternates: { canonical: "/themen" },
 };
 
 export default function ThemenPage() {

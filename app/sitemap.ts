@@ -8,7 +8,8 @@ const BASE = "https://www.ki-lampe.com";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  const staticPaths = ["", "/news", "/about", "/imprint", "/privacy", "/terms"];
+  // Legal pages (imprint/privacy/terms) are noindex, so they stay out of the sitemap.
+  const staticPaths = ["", "/news", "/about", "/themen"];
   const entries: MetadataRoute.Sitemap = staticPaths.map((p) => ({
     url: `${BASE}${p}`,
     lastModified: now,

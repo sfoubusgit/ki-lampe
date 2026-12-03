@@ -13,7 +13,9 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const t = getThema(params.slug);
-  return t ? { title: `${t.name} — KI-Lampe`, description: t.blurb } : {};
+  return t
+    ? { title: `${t.name} — KI-Lampe`, description: t.blurb, alternates: { canonical: `/themen/${params.slug}` } }
+    : {};
 }
 
 export default function ThemaPage({ params }: { params: { slug: string } }) {
